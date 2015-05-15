@@ -1,0 +1,1 @@
+If you like the project star it ![star](https://dl.dropboxusercontent.com/u/4277603/OneScript/star.png), watch it ![watch](https://dl.dropboxusercontent.com/u/4277603/OneScript/watch.png) and share it.
