@@ -1,1 +1,0 @@
-If you like the project star it, watch it and share it with others!
